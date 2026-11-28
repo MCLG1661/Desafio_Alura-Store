@@ -16,6 +16,10 @@ Projeto de **Data Analytics** desenvolvido para analisar o desempenho de quatro 
 
 A análise utiliza Python, Pandas e Matplotlib para transformar dados transacionais em indicadores comparáveis, visualizações, insights e uma recomendação executiva baseada em evidências.
 
+## English overview
+
+A retail analytics case comparing the performance of four Alura Store locations. Python, Pandas, and Matplotlib turn transaction data into comparable KPIs and visualizations to support a recommendation about which store to prioritize for sale.
+
 ---
 
 ## 🎯 Problema de Negócio
