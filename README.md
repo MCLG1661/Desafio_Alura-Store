@@ -438,7 +438,7 @@ O notebook pode ser aberto diretamente no Google Colab a partir do GitHub.
 Arquivo principal:
 
 ```text
-AluraStoreBr.ipynb
+AluraStoreBr_Portfolio.ipynb
 ```
 
 ### Execução local
@@ -458,7 +458,7 @@ cd Desafio_Alura-Store
 Abra o notebook:
 
 ```text
-AluraStoreBr.ipynb
+AluraStoreBr_Portfolio.ipynb
 ```
 
 em um ambiente compatível com Jupyter Notebook.
