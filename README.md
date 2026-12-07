@@ -1,12 +1,12 @@
 # 🛍️ Alura Store — Análise de Desempenho e Recomendação Estratégica
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Python](docs/badges/badge-6823044714b627164b09.svg)
+![Pandas](docs/badges/badge-54301d87c78b1f7d6dc1.svg)
+![Matplotlib](docs/badges/badge-6393a1e0447850a5e819.svg)
+![Google Colab](docs/badges/badge-cf88bd029da11362e25e.svg)
+![Jupyter](docs/badges/badge-0e216878f72ea7c9ece0.svg)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MCLG1661/Desafio_Alura-Store/blob/main/AluraStoreBr_Portfolio.ipynb)
+[![Open In Colab](docs/badges/badge-dfb4615ac36cf94cea03.svg)](https://colab.research.google.com/github/MCLG1661/Desafio_Alura-Store/blob/main/AluraStoreBr_Portfolio.ipynb)
 
 > **Dados → KPIs → Comparação → Insights → Recomendação → Decisão**
 
